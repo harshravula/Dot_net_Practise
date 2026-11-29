@@ -1,0 +1,17 @@
+# Compiled executables
+*.exe
+*.dll
+
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# Debug files
+*.pdb
+
+# Temporary files
+*.tmp
+*.log
