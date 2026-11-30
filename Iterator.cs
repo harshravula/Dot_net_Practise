@@ -2,8 +2,7 @@ using System;
 interface Iterator 
 {
 	bool hasNext();
-	int next();
-	
+	int next();	
 }
 class Stack :Iterator
 {
@@ -40,10 +39,8 @@ class Stack :Iterator
 		{
 			return stack[Index--];
 		}
-		return 0;
-		
-	}
-	
+		return 0;		
+	}	
 }
 class Node
 {
@@ -55,7 +52,6 @@ class Node
 		this.next=null;
 	}
 }
-
 class LinkedList 
 {
 	private Node head=null;
@@ -75,9 +71,7 @@ class LinkedList
 			temp=temp.next;
 		}
 		temp.next=newnode;
-	}
-	
-	
+	}	
 	public Iterator GetEnumerator()
 	{
 		return new Linkedlistiterator(head);
@@ -108,15 +102,13 @@ class Linkedlistiterator : Iterator
 class program
 {
 	public static void Main()
-	{
-		
+	{		
 		LinkedList list=new LinkedList();
 		list.add(100);
 		list.add(200);
 		list.add(300);
 		Iterator itr=list.GetEnumerator();
-		Iterator itr2=list.GetEnumerator();
-		
+		Iterator itr2=list.GetEnumerator();		
 		while(itr.hasNext())
 		{
 			Console.WriteLine(itr.next());
@@ -125,15 +117,12 @@ class program
 		Console.WriteLine("First End");
 		while(itr2.hasNext())
 		{
-			Console.WriteLine(itr2.next());
-			
+			Console.WriteLine(itr2.next());			
 		}
 		Console.WriteLine("Second End");
 		while(itr.hasNext())
 		{
-			Console.WriteLine(itr.next());
-			
-		}
-		
+			Console.WriteLine(itr.next());			
+		}		
 	}	
 }
